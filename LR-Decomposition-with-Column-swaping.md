@@ -1,12 +1,17 @@
 function [L,R,P] = myLuCols(A)
+
 % The function myLuCols calculates the LU-decomposition with 
 % column-pivotstrategy of a given matrix A
 %
+
+
 % Input: A regular nxn Matrix 
 % Output: L nxn lower trianglematrix
 %         R nxn upper trianglematrix
 %         p n   permutation vector
-%
+
+
+
   n = size(A,1);                        % get leading dimension of A
   p=1:n;                                % pivot element vector
   for k = 1:n-1                         % consider k-th column 
