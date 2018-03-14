@@ -37,8 +37,11 @@ d_k = d;
 k = 1;
 
 while (norm(res) > tol && k <= maxIt)
+
     % Calculate the optimal step size
+
     a = A*d_k;
+
     alpha = rho_k/(d_k'*a);
     
     % overwrite x_previous
