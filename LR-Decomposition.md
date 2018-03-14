@@ -1,7 +1,9 @@
 function [L, R] = myLu(A)
 
 %get dimension and allocate memory
+
 n = size(A,1);
+
 L = eye(n);
 
 for k=1:n
@@ -23,4 +25,5 @@ for k=1:n
 end
 
 R = A;
+
 end
